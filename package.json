@@ -13,7 +13,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "axios": "^0.19.2",
+    "axios": "^0.36.0",
     "commander": "^5.1.0",
     "mime": "^2.4.6"
   }
